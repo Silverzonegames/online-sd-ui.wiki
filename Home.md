@@ -6,4 +6,7 @@ Welcome to the online-sd-ui wiki!
 - [[ComfyUi]] (WIP)
 
 # Usage
-
+- [[Basics]]
+- [[Loras]]
+- [[Civitai]]
+- [[Settings]]
