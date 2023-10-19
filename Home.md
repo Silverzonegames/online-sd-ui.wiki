@@ -1,7 +1,9 @@
 Welcome to the online-sd-ui wiki!
 
-#Setup
-
+# Setup
+- [[AI Horde]]
+- [[Automatic1111]]
+- [[ComfyUi]] (WIP)
 
 # Usage
 
